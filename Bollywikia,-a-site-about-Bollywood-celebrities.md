@@ -6,7 +6,7 @@ Bollywood films are very popular among Indian people and they enjoy watching the
 
 > Around 14 million Indians go to the film every day, which likens to 1.4% of the whole populace. Cinematographers pay around a day's pay to take a gander at a Bollywood motion picture.
 
-## 5 Major facts of Bollywood's Popularity
+## 3 Major facts of Bollywood's Popularity
 
 1. The majority of the Bollywood films are melodramas with several songs and dance numbers, which is popularly known as "Masala" Films.
 
