@@ -8,10 +8,10 @@ Bollywood films are very popular among Indian people and they enjoy watching the
 
 ## 3 Major facts of Bollywood's Popularity
 
-1. The majority of the Bollywood films are melodramas with several songs and dance numbers, which is popularly known as "Masala" Films.
+1. The majority of the Bollywood films are melodramas with several songs and dance numbers, which is popularly known as "**Masala**" Films.
 
-2. Bollywood films have a great influence on Indian society. People love to emulate their favorite stars and the lives of Bollywood Celebrities are always under the scanner.
+2. Bollywood films have a great influence on **Indian society**. People love to emulate their favorite stars and the lives of Bollywood Celebrities are always under the scanner.
 
-3. Songs of Hindi movies play a great role in popularizing a film. Songs are usually released before the movie release, and before the movie comes to the theater, its songs have already become popular among the movie lovers.
+3. **Songs** of Hindi movies play a great role in popularizing a film. Songs are usually released before the movie release, and before the movie comes to the theater, its songs have already become popular among the movie lovers.
 
 Currently, Bollywikia only shares the details of Indian and International celebrities. But in the future, we will launch the new sections where we will discuss Bollywood gossips and controversies. Our plan is also to add one module on the Bollywikia website about the wallpapers and posters of celebrities. 
